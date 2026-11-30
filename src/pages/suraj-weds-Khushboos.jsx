@@ -77,15 +77,15 @@ const W = {
   cardImage: "", // Custom scratch background image URL (blank = Bihar heritage arch दिखेगा)
   music: "", // Custom MP3 path e.g. "/wedding-song.mp3" (blank = built-in Shehnai + Dholak)
   groomPhoto: "/marrige/suraj.jpeg", // /public/assets में फोटो डालें
-  bridePhoto: "/marrige/khushboo.jpeg", // /public/assets में फोटो डालें
+  bridePhoto: "/marriges/khushboo.jpeg", // /public/assets में फोटो डालें
   storyTag: "Two hearts from Araria & Purnia, united forever",
   story:
     "परमपिता परमेश्वर की असीम अनुकम्पा से सूरज और खुशबू के मंगल परिणय की मांगलिक बेला में पधार कर वर-वधू को आशीर्वाद प्रदान कर हमें अनुगृहीत करने की कृपा करें।",
   gallery: [
     { src: "/marrige/suraj.jpeg", caption: "Auspicious Beginnings" },
-    { src: "/marrige/khushboo.jpeg", caption: "Together in Blessings" },
+    { src: "/marriges/khushboo.jpeg", caption: "Together in Blessings" },
     { src: "/marrige/suraj.jpeg", caption: "Shubh Vivah · Purnia" },
-    { src: "/marrige/khushboo.jpeg", caption: "Suraj & Khushboo, Forever" },
+    { src: "/marrigse/khushboo.jpeg", caption: "Suraj & Khushboo, Forever" },
   ],
 };
 
