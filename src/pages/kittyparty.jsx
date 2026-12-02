@@ -15,7 +15,7 @@ const K = {
   dateISO: "2026-12-08T12:00:00",
   day: "Tuesday",
 
-  time: "12:00 pm – 4:00 pm",
+  time: "02:30 pm – 6:00 pm",
 
   city: "Tonk",
   venue: "DM Cafe, Tonk, Rajasthan",
@@ -282,7 +282,7 @@ function ZipperIntro({ go, onTap }) {
       <div className="half r denim"><div className="teeth" /></div>
       <div className="title">
         {/* <p className="lab" style={{ margin: "0 0 400px 0px", fontSize: ".85rem" }}>{K.club}</p> */}
-        <div className="script">You’re<br />invited!</div>
+        {/* <div className="script">You’re<br />invited!</div> */}
       </div>
       <svg className="slider" viewBox="0 0 54 96" aria-hidden="true">
         <rect x="9" y="0" width="36" height="46" rx="8" fill="#e9eef4" stroke="#8d9bad" strokeWidth="2.5" />
