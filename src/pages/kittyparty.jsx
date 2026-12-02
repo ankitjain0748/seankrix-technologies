@@ -6,44 +6,107 @@ import { QRCodeSVG } from "qrcode.react"; // npm i qrcode.react
 const K = {
   club: "Denim Divas Kitty Club",
   theme: "Denim & Diamonds",
-  host: "Neha Agarwal",
+
+  host: "Nehal Jain",
   hostLine: "invites all her fabulous ladies to a",
-  dateLabel: "5 December 2026",
-  dateParts: ["05", "DEC", "2026"], // printed under the 3 rivet buttons
-  dateISO: "2026-12-05T15:00:00", // live countdown target
-  day: "Saturday",
-  time: "3:00 pm – 7:00 pm",
-  city: "Jaipur",
-  venue: "Add venue / host's home address here, Jaipur, Rajasthan",
-  mapUrl: "https://maps.google.com/?q=Jaipur",
-  rsvpPhone: "919999999999", // WhatsApp number with country code, no + or spaces
+
+  dateLabel: "8 December 2026",
+  dateParts: ["08", "DEC", "2026"],
+  dateISO: "2026-12-08T12:00:00",
+  day: "Tuesday",
+
+  time: "12:00 pm – 4:00 pm",
+
+  city: "Tonk",
+  venue: "DM Cafe, Tonk, Rajasthan",
+  mapUrl: "https://maps.google.com/?q=DM+Cafe+Tonk",
+
+  rsvpPhone: "919782401647",
   rsvpBy: "2 December",
-  kitty: "₹2,000 per member", // leave "" to hide
-  nextHost: "Pooja Mehta", // leave "" to hide
+
+  kitty: "",
+  nextHost: "",
+
   luckyNote: "Show this card at the lucky draw table!",
+
   dress: "Denim on denim! Best look wins a prize.",
+
   events: [
-    { icon: "🥤", name: "Welcome drinks & selfie wall", when: "3:00 pm", where: "Entrance lounge" },
-    { icon: "👖", name: "Denim ramp walk", when: "3:45 pm", where: "The runway" },
-    { icon: "🎲", name: "Tambola & fun games", when: "4:30 pm", where: "Main hall" },
-    { icon: "🍰", name: "High tea & snacks", when: "5:30 pm", where: "Dining area" },
-    { icon: "🎁", name: "Lucky draw & kitty reveal", when: "6:15 pm", where: "Main hall" },
+    {
+      icon: "🥤",
+      name: "Welcome drinks & selfie wall",
+      when: "12:00 pm",
+      where: "Entrance lounge"
+    },
+    {
+      icon: "👖",
+      name: "Denim ramp walk",
+      when: "12:30 pm",
+      where: "The runway"
+    },
+    {
+      icon: "🎲",
+      name: "Tambola & fun games",
+      when: "1:15 pm",
+      where: "Main hall"
+    },
+    {
+      icon: "🍰",
+      name: "Lunch, high tea & snacks",
+      when: "2:15 pm",
+      where: "Dining area"
+    },
+    {
+      icon: "🎁",
+      name: "Lucky draw & kitty reveal",
+      when: "3:15 pm",
+      where: "Main hall"
+    }
   ],
+
   perks: [
-    { icon: "💃", title: "Show-stopper prize", text: "Best denim look takes home the crown" },
-    { icon: "🎶", title: "Music & dance", text: "Bollywood hits, antakshari & a dance floor" },
-    { icon: "🎟️", title: "Lucky draw", text: "Gifts and surprises for every table" },
+    {
+      icon: "💃",
+      title: "Show-stopper prize",
+      text: "Best denim look takes home the crown"
+    },
+    {
+      icon: "🎶",
+      title: "Music & dance",
+      text: "Bollywood hits, antakshari & a dance floor"
+    },
+    {
+      icon: "🎟️",
+      title: "Lucky draw",
+      text: "Gifts and surprises for every table"
+    }
   ],
-  music: "", // e.g. "/party-song.mp3" in /public. Empty = built-in upbeat party beat
+
+  music: "",
+
   storyTag: "Our favourite kitty moments",
+
   story: "Good food, great gossip and way too much laughter. Bring your best denim, your biggest smile and your loudest cheer, because this one is going to be iconic.",
+
   gallery: [
-    { src: "/assets/k1.jpg", caption: "Last month's ramp walk" },
-    { src: "/assets/k2.jpg", caption: "Tambola champions" },
-    { src: "/assets/k3.jpg", caption: "Squad goals" },
-    { src: "/assets/k4.jpg", caption: "Cheers, ladies!" },
-  ],
-};
+    {
+      src: "/assets/k1.jpg",
+      caption: "Last month's ramp walk"
+    },
+    {
+      src: "/assets/k2.jpg",
+      caption: "Tambola champions"
+    },
+    {
+      src: "/assets/k3.jpg",
+      caption: "Squad goals"
+    },
+    {
+      src: "/assets/k4.jpg",
+      caption: "Cheers, ladies!"
+    }
+  ]
+}; 
 
 const css = `
 @import url('https://fonts.googleapis.com/css2?family=Kaushan+Script&family=Oswald:wght@400;500;600&family=Poppins:wght@400;500;600&display=swap');
