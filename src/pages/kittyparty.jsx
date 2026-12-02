@@ -27,7 +27,7 @@ const K = {
   kitty: "",
   nextHost: "",
 
-  luckyNote: "Show this card at the lucky draw table!",
+  pocketNote: "Slay in your best denim — Best Dress winner takes the crown!",
 
   dress: "Denim on denim! Best look wins a prize.",
 
@@ -46,7 +46,7 @@ const K = {
     },
     {
       icon: "🎲",
-      name: "Tambola & fun games",
+      name: "Tambola & surprise game",
       when: "1:15 pm",
       where: "Main hall"
     },
@@ -55,20 +55,22 @@ const K = {
       name: "Lunch, high tea & snacks",
       when: "2:15 pm",
       where: "Dining area"
-    },
-    {
-      icon: "🎁",
-      name: "Lucky draw & kitty reveal",
-      when: "3:15 pm",
-      where: "Main hall"
     }
+    
   ],
+
+  // {
+  //     icon: "👑",
+  //     name: "Best dress award & kitty reveal",
+  //     when: "3:15 pm",
+  //     where: "Main hall"
+  //   }
 
   perks: [
     {
-      icon: "💃",
-      title: "Show-stopper prize",
-      text: "Best denim look takes home the crown"
+      icon: "🎲",
+      title: "Tambola & surprise game",
+      text: "Classic tambola rounds plus a secret game with fun prizes"
     },
     {
       icon: "🎶",
@@ -76,9 +78,9 @@ const K = {
       text: "Bollywood hits, antakshari & a dance floor"
     },
     {
-      icon: "🎟️",
-      title: "Lucky draw",
-      text: "Gifts and surprises for every table"
+      icon: "👑",
+      title: "Best dress award",
+      text: "Best denim look takes home the crown"
     }
   ],
 
@@ -90,23 +92,23 @@ const K = {
 
   gallery: [
     {
-      src: "/assets/k1.jpg",
-      caption: "Last month's ramp walk"
+      src: "/kitty/1.jpeg",
+      caption: "Last month's kitty squad"
     },
     {
-      src: "/assets/k2.jpg",
-      caption: "Tambola champions"
+      src: "/kitty/2.jpeg",
+      caption: "Last month's kitty Party"
     },
     {
-      src: "/assets/k3.jpg",
+    src: "/kitty/3.jpeg",
       caption: "Squad goals"
     },
     {
-      src: "/assets/k4.jpg",
+      src: "/kitty/4.jpeg",
       caption: "Cheers, ladies!"
     }
   ]
-}; 
+};
 
 const css = `
 @import url('https://fonts.googleapis.com/css2?family=Kaushan+Script&family=Oswald:wght@400;500;600&family=Poppins:wght@400;500;600&display=swap');
@@ -191,8 +193,8 @@ const css = `
 .kp .string{position:absolute;top:-34px;left:50%;width:80px;height:78px;margin-left:-40px;z-index:1}
 .kp .pocketbtn{display:block;margin:20px auto 0;padding:0;border:0;background:none;cursor:pointer;width:min(210px,56vw)}
 .kp .pocketbtn svg{width:100%;overflow:visible}
-.kp .lucky{transform:translateY(0);transition:transform .9s cubic-bezier(.3,1.4,.5,1)}
-.kp .pocketbtn.on .lucky{transform:translateY(-105px)}
+.kp .pocketcard{transform:translateY(0);transition:transform .9s cubic-bezier(.3,1.4,.5,1)}
+.kp .pocketbtn.on .pocketcard{transform:translateY(-105px)}
 .kp .pocketnote{min-height:2.6em;margin:8px 0 0;font-size:1.05rem;color:#fff}
 section.kp-s{position:relative;z-index:2;max-width:720px;margin:0 auto;padding:30px 16px;text-align:center}
 .kp h2{font-family:Oswald,sans-serif;font-weight:600;text-transform:uppercase;letter-spacing:.08em;font-size:clamp(1.5rem,6vw,2rem);color:var(--d2);margin-bottom:4px}
@@ -327,17 +329,17 @@ function RivetReveal({ onDone, onStart, onSound }) {
 /* ---------- jeans pocket surprise ---------- */
 function Pocket({ open, onOpen }) {
   return (
-    <button type="button" className={"pocketbtn" + (open ? " on" : "")} onClick={onOpen} aria-label={open ? "Lucky card pulled out" : "Tap the pocket for a surprise"}>
+    <button type="button" className={"pocketbtn" + (open ? " on" : "")} onClick={onOpen} aria-label={open ? "Best dress card pulled out" : "Tap the pocket for a surprise"}>
       <svg viewBox="0 -120 240 380" aria-hidden="true">
         <defs>
           <pattern id="kp-tw" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="6" height="6" fill="#2e5b8c" /><rect width="2" height="6" fill="#ffffff22" /></pattern>
         </defs>
-        <g className="lucky">
+        <g className="pocketcard">
           <rect x="45" y="30" width="150" height="110" rx="10" fill="#fffaf0" stroke="#f0c05a" strokeWidth="3" />
           <rect x="53" y="38" width="134" height="94" rx="6" fill="none" stroke="#ff7fa5" strokeWidth="2" strokeDasharray="5 4" />
-          <text x="120" y="68" textAnchor="middle" fontFamily="Oswald,sans-serif" fontWeight="600" fontSize="15" letterSpacing="2" fill="#e0678d">LUCKY DRAW</text>
+          <text x="120" y="68" textAnchor="middle" fontFamily="Oswald,sans-serif" fontWeight="600" fontSize="15" letterSpacing="2" fill="#e0678d">BEST DRESS</text>
           <path transform="translate(120 96)" d={DIAMOND} fill="#2e5b8c" />
-          <text x="120" y="124" textAnchor="middle" fontFamily="Poppins,sans-serif" fontWeight="500" fontSize="9.5" fill="#14263f">ENTRY CARD</text>
+          <text x="120" y="124" textAnchor="middle" fontFamily="Poppins,sans-serif" fontWeight="500" fontSize="9.5" fill="#14263f">DENIM QUEEN</text>
         </g>
         <path d="M20 20H220V168L120 242L20 168Z" fill="url(#kp-tw)" stroke="#14263f" strokeWidth="4" strokeLinejoin="round" />
         <path d="M30 30H210V162L120 228L30 162Z" fill="none" stroke="#f0c05a" strokeWidth="2.5" strokeDasharray="7 5" />
@@ -803,7 +805,7 @@ export default function KittyPartyPage() {
               </div>
 
               <Pocket open={pocket} onOpen={openPocket} />
-              <p className="pocketnote script" aria-live="polite" style={{ position: "relative" }}>{pocket ? K.luckyNote : "Tap the pocket, there’s a surprise inside"}</p>
+              <p className="pocketnote script" aria-live="polite" style={{ position: "relative" }}>{pocket ? K.pocketNote : "Tap the pocket, there’s a surprise inside"}</p>
             </div>
 
             <section className="kp-s">
