@@ -12,7 +12,7 @@ const K = {
 
   dateLabel: "8 December 2026",
   dateParts: ["08", "DEC", "2026"],
-  dateISO: "2026-12-08T12:00:00",
+  dateISO: "2026-12-08T14:30:00",
   day: "Tuesday",
 
   time: "02:30 pm – 6:00 pm",
@@ -35,36 +35,24 @@ const K = {
     {
       icon: "🥤",
       name: "Welcome drinks & selfie wall",
-      when: "12:00 pm",
       where: "Entrance lounge"
     },
     {
       icon: "👖",
       name: "Denim ramp walk",
-      when: "12:30 pm",
       where: "The runway"
     },
     {
       icon: "🎲",
       name: "Tambola & surprise game",
-      when: "1:15 pm",
       where: "Main hall"
     },
     {
       icon: "🍰",
-      name: "Lunch, high tea & snacks",
-      when: "2:15 pm",
+      name: "High tea & snacks",
       where: "Dining area"
     }
-    
   ],
-
-  // {
-  //     icon: "👑",
-  //     name: "Best dress award & kitty reveal",
-  //     when: "3:15 pm",
-  //     where: "Main hall"
-  //   }
 
   perks: [
     {
@@ -93,18 +81,18 @@ const K = {
   gallery: [
     {
       src: "/kitty/1.jpeg",
-      caption: "Last month's kitty squad"
+      caption: "Last month's ramp walk"
     },
     {
-      src: "/kitty/2.jpeg",
-      caption: "Last month's kitty Party"
+      src: "/assets/k2.jpeg",
+      caption: "Tambola champions"
     },
     {
-    src: "/kitty/3.jpeg",
+      src: "/assets/k3.jpeg",
       caption: "Squad goals"
     },
     {
-      src: "/kitty/4.jpeg",
+      src: "/assets/k4.jpeg",
       caption: "Cheers, ladies!"
     }
   ]
@@ -370,10 +358,11 @@ function useInView() {
 
 function EventCard({ event, index }) {
   const [ref, show] = useInView();
+  const meta = [event.when, event.where].filter(Boolean).join(" · ");
   return (
     <div ref={ref} className={`card denim stitch ev ${index % 2 ? "right" : "left"}${show ? " in" : ""}`}>
       <div className="ico">{event.icon}</div>
-      <div><h3>{event.name}</h3><p>{event.when} · {event.where}</p></div>
+      <div><h3>{event.name}</h3>{meta && <p>{meta}</p>}</div>
     </div>
   );
 }
