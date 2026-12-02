@@ -218,7 +218,7 @@ function ZipperIntro({ go, onTap }) {
       <div className="half l denim"><div className="teeth" /></div>
       <div className="half r denim"><div className="teeth" /></div>
       <div className="title">
-        <p className="lab" style={{ margin: "0 0 6px 40px", fontSize: ".85rem" }}>{K.club}</p>
+        <p className="lab" style={{ margin: "0 0 200px 0px", fontSize: ".85rem" }}>{K.club}</p>
         <div className="script">You’re<br />invited!</div>
       </div>
       <svg className="slider" viewBox="0 0 54 96" aria-hidden="true">
