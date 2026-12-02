@@ -84,15 +84,15 @@ const K = {
       caption: "Last month's ramp walk"
     },
     {
-      src: "/assets/k2.jpeg",
+      src: "/kitty/k2.jpeg",
       caption: "Tambola champions"
     },
     {
-      src: "/assets/k3.jpeg",
+      src: "/kitty/k3.jpeg",
       caption: "Squad goals"
     },
     {
-      src: "/assets/k4.jpeg",
+      src: "/kitty/k4.jpeg",
       caption: "Cheers, ladies!"
     }
   ]
