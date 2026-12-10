@@ -10,10 +10,10 @@ const K = {
   host: "Nehal Jain",
   hostLine: "invites all her fabulous ladies to a",
 
-  dateLabel: "8 December 2026",
-  dateParts: ["08", "DEC", "2026"],
-  dateISO: "2026-12-08T14:30:00",
-  day: "Tuesday",
+  dateLabel: "12 December 2026",
+  dateParts: ["12", "DEC", "2026"],
+  dateISO: "2026-12-12T14:30:00",
+  day: "Saturday",
 
   time: "02:30 pm – 6:00 pm",
 
