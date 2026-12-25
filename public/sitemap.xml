@@ -302,13 +302,48 @@
     <priority>0.8</priority>
   </url>
 
-  <url>
+<url>
     <loc>https://seankrixtechnologies.com/rajasthanwedding</loc>
     <lastmod>2026-07-21T00:00:00+05:30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
-
+  <url>
+    <loc>https://seankrixtechnologies.com/website-cost-calculator</loc>
+    <lastmod>2026-12-25T00:00:00+05:30</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://seankrixtechnologies.com/free-website-audit</loc>
+    <lastmod>2026-12-25T00:00:00+05:30</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://seankrixtechnologies.com/free-consultation</loc>
+    <lastmod>2026-12-25T00:00:00+05:30</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://seankrixtechnologies.com/website-maintenance</loc>
+    <lastmod>2026-12-25T00:00:00+05:30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://seankrixtechnologies.com/ai-business-solutions</loc>
+    <lastmod>2026-12-25T00:00:00+05:30</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://seankrixtechnologies.com/website-redesign</loc>
+    <lastmod>2026-12-25T00:00:00+05:30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
 
   <url>
     <loc>https://seankrixtechnologies.com/web-planner</loc>

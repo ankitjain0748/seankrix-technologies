@@ -31,9 +31,15 @@ const servicesLinks = [
   { name: "Digital Marketing", href: "/services/digital-marketing" },
   { name: "SEO Services", href: "/services/seo-optimization" },
   { name: "E-Commerce Development", href: "/services/ecommerce-development" },
+  { name: "AI Business Solutions", href: "/ai-business-solutions" },
+  { name: "Website Maintenance", href: "/website-maintenance" },
+  { name: "Website Redesign", href: "/website-redesign" },
 ];
 
 const companyLinks = [
+  { name: "Website Cost Calculator", href: "/website-cost-calculator" },
+  { name: "Free Website Audit", href: "/free-website-audit" },
+  { name: "Free Consultation", href: "/free-consultation" },
   { name: "Careers", href: "/careers" },
   { name: "Case Studies", href: "/case-studies" },
   { name: "Privacy Policy", href: "/privacy-policy" },
@@ -77,14 +83,22 @@ export default function Footer() {
               Ready To Grow Your Business?
             </h2>
             <p className="text-gray-400 mt-3 text-sm md:text-base max-w-xl mx-auto font-light leading-relaxed">
-              Let's engineer powerful, high-converting digital solutions together. Contact our experts today for a strategy blueprint session.
+              Let&apos;s engineer powerful, high-converting digital solutions together. Contact our experts today for a strategy blueprint session.
             </p>
-            <Link
-              href="/contact"
-              className="inline-flex mt-8 bg-[#00BFFF] hover:bg-white text-black font-semibold text-sm px-8 py-3.5 rounded-xl transition-all duration-300 shadow-xl shadow-[#00BFFF]/10 hover:shadow-white/5"
-            >
-              Get Free Consultation
-            </Link>
+            <div className="mt-8 flex flex-wrap justify-center gap-3">
+              <Link
+                href="/free-consultation"
+                className="inline-flex bg-[#00BFFF] hover:bg-white text-black font-semibold text-sm px-8 py-3.5 rounded-xl transition-all duration-300 shadow-xl shadow-[#00BFFF]/10 hover:shadow-white/5"
+              >
+                Get Free Consultation
+              </Link>
+              <Link
+                href="/website-cost-calculator"
+                className="inline-flex border border-white/15 hover:border-[#00BFFF] text-white hover:text-[#00BFFF] font-semibold text-sm px-7 py-3.5 rounded-xl transition-all duration-300"
+              >
+                Calculate Website Cost
+              </Link>
+            </div>
           </div>
         </div>
 
@@ -117,16 +131,16 @@ export default function Footer() {
                 <div className="text-[#00BFFF] group-hover:scale-110 transition-transform"><EnvelopeIcon size={14} /></div>
                 <span className="text-xs md:text-sm font-light break-all">info@seankrixtechnologies.com</span>
               </div>
-             <div className="flex items-start gap-3 text-gray-300">
-  <div className="text-[#00BFFF] mt-1 shrink-0">
-    <FaMapMarkerAlt size={14} />
-  </div>
-  <span className="text-xs md:text-sm font-light leading-relaxed">
-    House No. 2, Jain Mohan Badi,<br />
-    Near Surajpole Gate, Jaipur,<br />
-    Rajasthan, India - 302003
-  </span>
-</div>
+              <div className="flex items-start gap-3 text-gray-300">
+                <div className="text-[#00BFFF] mt-1 shrink-0">
+                  <FaMapMarkerAlt size={14} />
+                </div>
+                <span className="text-xs md:text-sm font-light leading-relaxed">
+                  House No. 2, Jain Mohan Badi,<br />
+                  Near Surajpole Gate, Jaipur,<br />
+                  Rajasthan, India - 302003
+                </span>
+              </div>
             </div>
 
             {/* Social Connection Badges */}
@@ -182,7 +196,7 @@ export default function Footer() {
           {/* Directory Links Column 3 */}
           <div className="lg:col-span-3">
             <h3 className="font-semibold text-sm tracking-wider uppercase mb-5 text-white">
-              Company
+              Tools &amp; Company
             </h3>
             <ul className="space-y-3 text-gray-400 text-xs md:text-sm font-light">
               {companyLinks?.map((link) => (
@@ -205,7 +219,7 @@ export default function Footer() {
               © {new Date().getFullYear()} Seankrix Technologies. All Rights Reserved.
             </p>
             <p className="text-center sm:text-right hover:text-gray-400 transition-colors duration-200">
-              Designed & Engineered at Seankrix Lab
+              Designed &amp; Engineered at Seankrix Lab
             </p>
           </div>
         </div>
